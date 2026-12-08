@@ -1,73 +1,59 @@
-# Salut, moi c'est Nihad 
+<div align="center">
 
- **Développeuse Fullstack** en alternance chez **SNCF**
-Après une riche expérience professionnelle, je suis de retour dans le développement avec une vraie passion pour les nouvelles technologies, la **cybersécurité** et l'**intelligence artificielle**.
+<img src="assets/hero.svg" width="100%" alt="Nihad Chliyah — Développeuse Fullstack"/>
 
----
+<br/>
 
-##  En ce moment
+<img src="https://komarev.com/ghpvc/?username=nihadchliyah&label=VUES%20DU%20PROFIL&color=9b7bff&style=flat-square" alt="Vues du profil"/>
 
--  **Alternance Développeuse Fullstack** chez **SNCF**
--  **En formation chez IT Akademy** — préparation du titre **Développeur Full Stack (RNCP 38606 — Niveau 6)**
--  Toujours en veille sur les nouvelles technos, l'IA et la cybersécurité
+<br/><br/>
 
----
+<img src="assets/chat.svg" width="100%" alt="À propos de moi"/>
 
-##  Technologies
+<br/><br/>
 
-**Langages & Frameworks**
+<img src="assets/stack.svg" width="100%" alt="Tech stack"/>
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
-![ASP.NET](https://img.shields.io/badge/-ASP.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![WordPress](https://img.shields.io/badge/-WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+<br/><br/>
 
-**Bases de données**
+<img src="assets/stats.svg" width="100%" alt="Statistiques GitHub et langages"/>
 
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+<br/><br/>
 
-**Microsoft Power Platform**
+<img src="assets/streak.svg" width="100%" alt="Résumé des contributions"/>
 
-![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Power Apps](https://img.shields.io/badge/-Power%20Apps-742774?style=flat-square&logo=powerapps&logoColor=white)
-![Power Automate](https://img.shields.io/badge/-Power%20Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white)
-![Excel](https://img.shields.io/badge/-Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+<br/><br/>
 
-**Méthodes & Outils**
+<img src="assets/contributions.svg" width="100%" alt="Calendrier des contributions"/>
 
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![UML](https://img.shields.io/badge/-UML-FABD14?style=flat-square&logo=diagrams.net&logoColor=black)
-![Agile](https://img.shields.io/badge/-Méthodes%20Agiles-0052CC?style=flat-square&logo=jira&logoColor=white)
+<br/><br/>
 
----
+## Projets phares
 
-##  Ce qui me passionne
+<a href="https://github.com/nihadchliyah/snake-genetic-ai"><img src="assets/project-snake-genetic-ai.svg" width="49%" alt="snake-genetic-ai"/></a>
+<a href="https://github.com/nihadchliyah/TaskFlow-Laravel"><img src="assets/project-TaskFlow-Laravel.svg" width="49%" alt="TaskFlow-Laravel"/></a>
+<a href="https://github.com/nihadchliyah/mediatheque-api"><img src="assets/project-mediatheque-api.svg" width="49%" alt="mediatheque-api"/></a>
+<a href="https://github.com/nihadchliyah/Lyon_Local_food"><img src="assets/project-Lyon_Local_food.svg" width="49%" alt="Lyon_Local_food"/></a>
 
--  **Nouvelles technologies** — toujours curieuse d'apprendre
+<br/><br/>
 
----
+## Formations
 
-##  Formations
+| Diplôme | École | Année |
+| :-- | :-- | :-: |
+| Développeur Full Stack — RNCP 38606 (niveau 6) | IT Akademy | En cours |
+| POEC Développeuse Cybersécurité | EPSI Lyon | 2025 |
+| DUT Développement Informatique | ISTA — Maroc | 2012 – 2014 |
 
-| Diplôme                           | École        | Année      |
-| ---------------------------------- | ------------- | ----------- |
-| POEC Développeuse Cybersécurité | EPSI Lyon     | 2025        |
-| DUT Développement Informatique    | ISTA — Maroc | 2012 - 2014 |
+<br/>
 
----
+## Me contacter
 
-##  Me contacter
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nihad%20Chliyah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nihad-chliyah-71bb99128/)
+[![GitHub](https://img.shields.io/badge/GitHub-nihadchliyah-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nihadchliyah)
 
-[![GitHub](https://img.shields.io/badge/-nihadchliyah-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/nihadchliyah)
-[![LinkedIn](https://img.shields.io/badge/-Nihad%20Chliyah-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nihad-chliyah-71bb99128/)
+<br/>
 
----
+<sub><i>« La meilleure façon d'apprendre, c'est de faire. »</i></sub>
 
-*"La meilleure façon d'apprendre, c'est de faire."* 
+</div>
