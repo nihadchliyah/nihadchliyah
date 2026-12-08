@@ -52,10 +52,14 @@ CONFIG = {
             ("PHP", "PHP", "#777bb4", "#fff"), ("Py", "Python", "#3776ab", "#ffd43b"),
             ("Jv", "Java", "#ed8b00", "#fff"), ("C#", "C#", "#239120", "#fff"),
         ]),
-        ("BACKEND & DONNÉES", "#5eead4", [
+        ("BACKEND & FRAMEWORKS", "#5eead4", [
             ("N", "Node.js", "#5fa04e", "#fff"), (".NET", "ASP.NET", "#512bd4", "#fff"),
             ("SB", "Spring Boot", "#6db33f", "#fff"), ("Lv", "Laravel", "#ff2d20", "#fff"),
-            ("SQL", "SQL", "#4479a1", "#fff"), ("WP", "WordPress", "#21759b", "#fff"),
+            ("WP", "WordPress", "#21759b", "#fff"),
+        ]),
+        ("BASES DE DONNÉES", "#f472b6", [
+            ("SQL", "SQL", "#4479a1", "#fff"), ("My", "MySQL", "#00758f", "#f29111"),
+            ("DV", "Dataverse", "#0b8a6f", "#fff"),
         ]),
         ("OUTILS & POWER PLATFORM", "#fbbf24", [
             ("Git", "Git", "#f05032", "#fff"), ("GH", "GitHub", "#2b3137", "#fff"),
