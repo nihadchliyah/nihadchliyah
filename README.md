@@ -28,7 +28,7 @@
 
 <br/><br/>
 
-## Projets phares
+<img src="assets/section-projets.svg" width="100%" alt="Projets phares"/>
 
 <a href="https://github.com/nihadchliyah/snake-genetic-ai"><img src="assets/project-snake-genetic-ai.svg" width="49%" alt="snake-genetic-ai"/></a>
 <a href="https://github.com/nihadchliyah/TaskFlow-Laravel"><img src="assets/project-TaskFlow-Laravel.svg" width="49%" alt="TaskFlow-Laravel"/></a>
@@ -37,23 +37,19 @@
 
 <br/><br/>
 
-## Formations
+<img src="assets/section-formations.svg" width="100%" alt="Formations"/>
 
-| Diplôme | École | Année |
-| :-- | :-- | :-: |
-| Développeur Full Stack — RNCP 38606 (niveau 6) | IT Akademy | En cours |
-| POEC Développeuse Cybersécurité | EPSI Lyon | 2025 |
-| DUT Développement Informatique | ISTA — Maroc | 2012 – 2014 |
+<img src="assets/formations.svg" width="100%" alt="Formations : Développeur Full Stack (IT Akademy, en cours), POEC Développeuse Cybersécurité (EPSI Lyon, 2025), DUT Développement Informatique (ISTA Maroc, 2012-2014)"/>
 
-<br/>
+<br/><br/>
 
-## Me contacter
+<img src="assets/section-contact.svg" width="100%" alt="Me contacter"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nihad%20Chliyah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nihad-chliyah-71bb99128/)
-[![GitHub](https://img.shields.io/badge/GitHub-nihadchliyah-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nihadchliyah)
+<a href="https://www.linkedin.com/in/nihad-chliyah-71bb99128/"><img src="assets/contact-linkedin.svg" width="49%" alt="LinkedIn"/></a>
+<a href="https://github.com/nihadchliyah"><img src="assets/contact-github.svg" width="49%" alt="GitHub"/></a>
 
-<br/>
+<br/><br/>
 
-<sub><i>« La meilleure façon d'apprendre, c'est de faire. »</i></sub>
+<img src="assets/footer.svg" width="100%" alt="« La meilleure façon d'apprendre, c'est de faire. »"/>
 
 </div>
