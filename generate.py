@@ -59,7 +59,8 @@ CONFIG = {
         ]),
         ("BASES DE DONNÉES", "#f472b6", [
             ("SQL", "SQL", "#4479a1", "#fff"), ("My", "MySQL", "#00758f", "#f29111"),
-            ("DV", "Dataverse", "#0b8a6f", "#fff"),
+            ("DV", "Dataverse", "#0b8a6f", "#fff"), ("MSS", "SQL Server", "#cc2927", "#fff"),
+            ("PG", "PostgreSQL", "#336791", "#fff"), ("Mo", "MongoDB", "#47a248", "#fff"),
         ]),
         ("OUTILS & POWER PLATFORM", "#fbbf24", [
             ("Git", "Git", "#f05032", "#fff"), ("GH", "GitHub", "#2b3137", "#fff"),
@@ -75,6 +76,21 @@ CONFIG = {
         ("mediatheque-api", "API de gestion de médiathèque écrite en TypeScript.", "TypeScript", ["API REST", "Node.js"]),
         ("Lyon_Local_food", "Application web autour de l'alimentation locale à Lyon.", "JavaScript", ["Web", "Front-end"]),
     ],
+    "sections": {
+        "projets": ("Projets phares", "CLIQUEZ SUR UNE CARTE POUR L'OUVRIR"),
+        "formations": ("Formations", "PARCOURS"),
+        "contact": ("Me contacter", "RÉPONSE RAPIDE"),
+    },
+    "formations": [
+        ("Développeur Full Stack — RNCP 38606 (niveau 6)", "IT Akademy", "En cours", "Alternance chez SNCF"),
+        ("POEC Développeuse Cybersécurité", "EPSI Lyon", "2025", "Sécurité des applications et des systèmes"),
+        ("DUT Développement Informatique", "ISTA — Maroc", "2012 – 2014", "Bases de la programmation et des bases de données"),
+    ],
+    "contacts": [
+        ("linkedin", "LinkedIn", "Nihad Chliyah", "#0a66c2", "in"),
+        ("github", "GitHub", "@nihadchliyah", "#9b7bff", "</>"),
+    ],
+    "quote": "La meilleure façon d'apprendre, c'est de faire.",
 }
 
 LANG_COLORS = {
@@ -595,6 +611,92 @@ def projects():
         write(f"project-{name}.svg", svg(H, body, w=pw))
 
 
+# --------------------------------------------------------------------------
+# 8. Titres de section, formations, contacts, citation
+# --------------------------------------------------------------------------
+def sections():
+    H = 64
+    for key, (title, right) in CONFIG["sections"].items():
+        body = (f'<rect x="24" y="22" width="4" height="20" rx="2" fill="url(#sg)"/>'
+                + t(40, 39, title, 19, "#f2f3f7", 800)
+                + t(W - 24, 37, right, 10, "#5c606b", 500, MONO, "end", 'letter-spacing="1.5"')
+                + f'<rect x="0" y="{H - 2}" width="140" height="2" fill="url(#line)">'
+                f'<animate attributeName="x" values="-140;{W};{W}" keyTimes="0;0.6;1" dur="5s" repeatCount="indefinite"/></rect>')
+        defs = ('<defs><linearGradient id="sg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#9b7bff"/>'
+                '<stop offset="1" stop-color="#5eead4"/></linearGradient>'
+                '<linearGradient id="line" x1="0" x2="1"><stop offset="0" stop-color="#9b7bff" stop-opacity="0"/>'
+                '<stop offset="0.5" stop-color="#9b7bff"/><stop offset="1" stop-color="#5eead4" stop-opacity="0"/></linearGradient>'
+                f'<clipPath id="cp"><rect width="{W}" height="{H}" rx="16"/></clipPath></defs>')
+        write(f"section-{key}.svg", svg(H, defs + f'<g clip-path="url(#cp)">{body}</g>'))
+
+
+def formations():
+    items = CONFIG["formations"]
+    step, top = 88, 22
+    H = top + len(items) * step + 10
+    out, css = [], []
+    lx = 70
+    out.append(f'<line x1="{lx}" y1="{top + 24}" x2="{lx}" y2="{top + (len(items) - 1) * step + 24}" stroke="#2c2f38" stroke-width="2"/>')
+    out.append(f'<line x1="{lx}" y1="{top + 24}" x2="{lx}" y2="{top + 24}" stroke="url(#tl)" stroke-width="2">'
+               f'<animate attributeName="y2" from="{top + 24}" to="{top + (len(items) - 1) * step + 24}" dur="1.4s" begin="0.2s" fill="freeze"/></line>')
+    for i, (title, school, year, detail) in enumerate(items):
+        y = top + i * step
+        col = PALETTE[i % len(PALETTE)]
+        live = year.lower().startswith("en cours")
+        pulse = (f'<circle cx="{lx}" cy="{y + 24}" r="7" fill="none" stroke="{col}"><animate attributeName="r" values="7;16" dur="1.8s" repeatCount="indefinite"/>'
+                 f'<animate attributeName="opacity" values="0.8;0" dur="1.8s" repeatCount="indefinite"/></circle>') if live else ""
+        card_x = 100
+        yw = len(year) * 7.2 + 24
+        out.append(f'<g class="f" style="animation-delay:{0.25 + i * 0.35:.2f}s">'
+                   f'{pulse}<circle cx="{lx}" cy="{y + 24}" r="7" fill="{BG}" stroke="{col}" stroke-width="3"/>'
+                   f'<rect x="{card_x}" y="{y}" width="{W - card_x - 24}" height="70" rx="12" fill="#15161c" stroke="{BORDER}"/>'
+                   f'<rect x="{card_x}" y="{y + 14}" width="3" height="42" rx="1.5" fill="{col}"/>'
+                   + t(card_x + 20, y + 28, title, 14.5, "#f2f3f7", 700)
+                   + t(card_x + 20, y + 50, f"{school}  ·  {detail}", 12, "#aeb2bc", 400)
+                   + f'<rect x="{W - 44 - yw:.0f}" y="{y + 14}" width="{yw:.0f}" height="24" rx="12" fill="{col}" fill-opacity="0.14" stroke="{col}" stroke-opacity="0.4"/>'
+                   + t(W - 44 - yw / 2, y + 30, year, 11.5, col, 700, MONO, "middle")
+                   + "</g>")
+    defs = ('<defs><linearGradient id="tl" x1="0" x2="0" y1="0" y2="1" gradientUnits="userSpaceOnUse">'
+            '<stop offset="0" stop-color="#9b7bff"/><stop offset="1" stop-color="#5eead4"/></linearGradient></defs>')
+    style = (".f{opacity:0;animation:fi .6s ease forwards}"
+             "@keyframes fi{from{opacity:0;transform:translateX(12px)}to{opacity:1;transform:translateX(0)}}")
+    write("formations.svg", svg(H, defs + "".join(out), style))
+
+
+def contacts():
+    pw, H = 410, 84
+    for i, (key, label, handle, col, glyph) in enumerate(CONFIG["contacts"]):
+        out = [f'<rect x="20" y="18" width="48" height="48" rx="12" fill="{col}"/>',
+               t(44, 49, glyph, 18 if len(glyph) < 3 else 14, "#ffffff", 800, SANS if len(glyph) < 3 else MONO, "middle"),
+               t(84, 38, label, 15.5, "#f2f3f7", 700),
+               t(84, 58, handle, 12, "#aeb2bc", 400, MONO),
+               f'<g><circle cx="{pw - 42}" cy="42" r="16" fill="{col}" fill-opacity="0.15" stroke="{col}" stroke-opacity="0.5"/>'
+               f'<path d="M{pw - 48} 42h12m-5-5 5 5-5 5" stroke="{col}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'
+               f'<animateTransform attributeName="transform" type="translate" values="0 0;3 0;0 0" dur="1.6s" repeatCount="indefinite"/></path></g>',
+               f'<rect y="0" width="60" height="{H}" fill="url(#sh)" x="-80" transform="skewX(-20)">'
+               f'<animate attributeName="x" values="-80;{pw + 80};{pw + 80}" keyTimes="0;0.35;1" dur="5s" begin="{i * 0.9}s" repeatCount="indefinite"/></rect>']
+        defs = ('<defs><linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/>'
+                '<stop offset="0.5" stop-color="#fff" stop-opacity="0.07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>'
+                f'<clipPath id="cp"><rect width="{pw}" height="{H}" rx="16"/></clipPath></defs>')
+        write(f"contact-{key}.svg", svg(H, defs + f'<g clip-path="url(#cp)">{"".join(out)}</g>', w=pw))
+
+
+def footer():
+    H = 130
+    q = "« " + CONFIG["quote"] + " »"
+    wd = len(q) * 9.6
+    x0 = (W - wd) / 2
+    out = [t(W / 2, 34, "~/github $ echo $DEVISE", 11, "#5c606b", 400, MONO, "middle"),
+           f'<clipPath id="qc"><rect x="{x0:.0f}" y="44" height="34" width="0">'
+           f'<animate attributeName="width" values="0;{wd + 10:.0f};{wd + 10:.0f}" keyTimes="0;0.35;1" dur="8s" repeatCount="indefinite"/></rect></clipPath>',
+           t(W / 2, 68, q, 16, "url(#qg)", 600, MONO, "middle", 'clip-path="url(#qc)"'),
+           f'<line x1="{W / 2 - 60}" y1="92" x2="{W / 2 + 60}" y2="92" stroke="{BORDER}"/>',
+           t(W / 2, 114, "Merci de votre visite · " + CONFIG["name"], 11.5, MUTED, 500, SANS, "middle")]
+    defs = ('<defs><linearGradient id="qg" x1="0" x2="1"><stop offset="0" stop-color="#d8ccff"/>'
+            '<stop offset="1" stop-color="#5eead4"/></linearGradient></defs>')
+    write("footer.svg", svg(H, defs + "".join(out)))
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     data = load_data()
@@ -606,6 +708,10 @@ def main():
     streak_card(data, total)
     heatmap(data, total)
     projects()
+    sections()
+    formations()
+    contacts()
+    footer()
     print("Cartes générées dans", OUT)
 
 
