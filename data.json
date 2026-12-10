@@ -4,18 +4,19 @@
  "public_repos": 15,
  "stars": 0,
  "languages": {
-  "JavaScript": 530736,
-  "CSS": 114870,
-  "HTML": 171005,
+  "JavaScript": 530918,
+  "CSS": 114912,
+  "HTML": 171015,
   "PHP": 496685,
   "Hack": 1737,
   "Blade": 218045,
   "Jinja": 4408,
-  "Shell": 8489,
+  "Shell": 11365,
   "TypeScript": 101168,
   "Dockerfile": 728,
-  "Assembly": 7498,
-  "Makefile": 658,
+  "Assembly": 21943,
+  "C": 11010,
+  "Makefile": 2273,
   "PowerShell": 2874
  },
  "calendar": [
@@ -1489,8 +1490,12 @@
   ],
   [
    "2026-12-09",
-   35
+   38
+  ],
+  [
+   "2026-12-10",
+   15
   ]
  ],
- "snapshot": "2026-12-09"
+ "snapshot": "2026-12-10"
 }
