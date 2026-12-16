@@ -1,23 +1,22 @@
 {
  "login": "nihadchliyah",
  "followers": 2,
- "public_repos": 15,
+ "public_repos": 14,
  "stars": 0,
  "languages": {
-  "JavaScript": 530918,
-  "CSS": 114912,
-  "HTML": 171015,
+  "JavaScript": 464474,
+  "CSS": 68943,
+  "HTML": 148144,
   "PHP": 496685,
   "Hack": 1737,
   "Blade": 218045,
   "Jinja": 4408,
-  "Shell": 11365,
+  "Shell": 8012,
   "TypeScript": 101168,
   "Dockerfile": 728,
   "Assembly": 21943,
   "C": 11010,
-  "Makefile": 2273,
-  "PowerShell": 2874
+  "Makefile": 2273
  },
  "calendar": [
   [
@@ -1462,7 +1461,7 @@
   ],
   [
    "2026-12-09",
-   38
+   16
   ],
   [
    "2026-12-10",
